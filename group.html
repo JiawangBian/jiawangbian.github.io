@@ -10,8 +10,8 @@
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400..600&display=swap">
-    <link rel="stylesheet" href="style.css?v=20261123b">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&display=swap">
+    <link rel="stylesheet" href="style.css?v=20261203a">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.2/css/academicons.min.css">
 </head>
@@ -39,7 +39,22 @@
     <div class="main-container">
         <!-- Group Section -->
         <section class="section-group">
-            <h2>NTU - Spatial Intelligence Lab</h2>
+            <div class="lab-mark">
+                <svg class="lab-emblem" viewBox="0 0 200 200" role="img" aria-label="SIL emblem">
+                    <defs>
+                        <linearGradient id="sil-ramp" x1="0" y1="0" x2="1" y2="1"><stop class="sr1" offset="0"/><stop class="sr2" offset=".35"/><stop class="sr3" offset=".65"/><stop class="sr4" offset=".9"/></linearGradient>
+                        <path id="sil-ring" d="M100 100 m-80 0 a80 80 0 1 1 160 0 a80 80 0 1 1 -160 0" fill="none"/>
+                    </defs>
+                    <circle cx="100" cy="100" r="96" fill="none" stroke="currentColor" stroke-width="1.6"/>
+                    <circle cx="100" cy="100" r="66" fill="none" stroke="currentColor" stroke-width="1"/>
+                    <text class="lab-emblem-ring" font-size="13" fill="currentColor"><textPath href="#sil-ring" startOffset="0" textLength="492" lengthAdjust="spacing">SPATIAL INTELLIGENCE LAB · NTU · SINGAPORE · </textPath></text>
+                    <text class="lab-emblem-sil" x="98" y="123" text-anchor="middle" font-size="70" letter-spacing="1" fill="url(#sil-ramp)">SIL</text>
+                </svg>
+                <div>
+                    <h2><i>Spatial</i> Intelligence Lab</h2>
+                    <div class="lab-sub">NTU · Singapore</div>
+                </div>
+            </div>
             <p class="page-lead">We study spatial intelligence: enabling AI to perceive, understand, and interact with the physical world. Our work spans 3D/4D reconstruction, generative AI, world models, and vision-language models, with applications in autonomous driving, AR/VR, and robotics.</p>
 
             <h3>Group Leader &amp; Administrator</h3>

@@ -1054,3 +1054,66 @@ a.nav-brand:hover {
         transition: none !important;
     }
 }
+
+/* ============================================
+   Lab mark (Group page)
+   ============================================ */
+.lab-mark {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 8px;
+}
+
+.lab-emblem {
+    flex: none;
+    width: 104px;
+    height: 104px;
+    color: var(--color-text-primary);
+}
+
+.lab-emblem-ring { font-family: var(--font-mono); font-weight: 500; }
+.lab-emblem-sil { font-family: var(--font-display); font-style: italic; font-weight: 400; }
+
+.sr1 { stop-color: #1a1466; }
+.sr2 { stop-color: #6a1b9a; }
+.sr3 { stop-color: #c2334f; }
+.sr4 { stop-color: #f08a3c; }
+[data-theme="dark"] .sr1 { stop-color: #8f86ff; }
+[data-theme="dark"] .sr2 { stop-color: #c77be0; }
+[data-theme="dark"] .sr3 { stop-color: #ee6f86; }
+[data-theme="dark"] .sr4 { stop-color: #f6b25e; }
+
+.section-group .lab-mark h2 {
+    margin: 0;
+    font-weight: 400;
+    letter-spacing: -0.025em;
+}
+
+.lab-mark h2 i { font-style: italic; }
+
+.lab-sub {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 12px;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+}
+
+.lab-sub::before {
+    content: '';
+    width: 44px;
+    height: 2px;
+    background: var(--depth-ramp);
+}
+
+@media (max-width: 640px) {
+    .lab-mark { gap: 16px; }
+    .lab-emblem { width: 72px; height: 72px; }
+    .section-group .lab-mark h2 { font-size: 30px; }
+}
