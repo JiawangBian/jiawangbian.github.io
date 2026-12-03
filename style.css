@@ -1061,40 +1061,40 @@ a.nav-brand:hover {
 .lab-mark {
     display: flex;
     align-items: center;
-    gap: 24px;
+    gap: 14px;
     margin-bottom: 8px;
 }
 
-.lab-emblem {
+.lab-logo {
     flex: none;
-    width: 104px;
-    height: 104px;
-    color: var(--color-text-primary);
+    width: 170px;
+    height: 98px;
 }
 
-.lab-emblem-ring { font-family: var(--font-mono); font-weight: 500; }
-.lab-emblem-sil { font-family: var(--font-display); font-style: italic; font-weight: 400; }
+.lab-logo-sil { font-family: 'Inter', sans-serif; font-style: italic; font-weight: 800; }
+.lab-logo-orbit { stroke: var(--color-background); }
 
-.sr1 { stop-color: #1a1466; }
-.sr2 { stop-color: #6a1b9a; }
-.sr3 { stop-color: #c2334f; }
-.sr4 { stop-color: #f08a3c; }
-[data-theme="dark"] .sr1 { stop-color: #8f86ff; }
-[data-theme="dark"] .sr2 { stop-color: #c77be0; }
-[data-theme="dark"] .sr3 { stop-color: #ee6f86; }
-[data-theme="dark"] .sr4 { stop-color: #f6b25e; }
+.st1 { stop-color: #3a2fb0; }
+.st2 { stop-color: #7a22a8; }
+.st3 { stop-color: #c2334f; }
+[data-theme="dark"] .st1 { stop-color: #8f86ff; }
+[data-theme="dark"] .st2 { stop-color: #c77be0; }
+[data-theme="dark"] .st3 { stop-color: #ee6f86; }
 
 .section-group .lab-mark h2 {
     margin: 0;
-    font-weight: 400;
-    letter-spacing: -0.025em;
+    font-family: 'Montserrat', var(--font-sans);
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.015em;
+    color: #14104f;
 }
 
+[data-theme="dark"] .section-group .lab-mark h2 { color: var(--color-text-primary); }
+
 .lab-sub {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-top: 12px;
+    margin-top: 10px;
     font-family: var(--font-mono);
     font-size: 10.5px;
     font-weight: 500;
@@ -1103,15 +1103,9 @@ a.nav-brand:hover {
     color: var(--color-text-muted);
 }
 
-.lab-sub::before {
-    content: '';
-    width: 44px;
-    height: 2px;
-    background: var(--depth-ramp);
-}
-
 @media (max-width: 640px) {
-    .lab-mark { gap: 16px; }
-    .lab-emblem { width: 72px; height: 72px; }
-    .section-group .lab-mark h2 { font-size: 30px; }
+    .lab-mark { gap: 8px; }
+    .lab-logo { width: 118px; height: 68px; }
+    .section-group .lab-mark h2 { font-size: 23px; }
+    .lab-sub { font-size: 9px; margin-top: 7px; }
 }
