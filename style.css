@@ -1073,7 +1073,7 @@ a.nav-brand:hover {
 }
 
 .lab-emblem-ring { font-family: var(--font-mono); font-weight: 500; }
-.lab-emblem-sil { font-family: var(--font-display); font-weight: 400; }
+.lab-emblem-sil { font-family: var(--font-display); font-style: italic; font-weight: 400; }
 
 .sr1 { stop-color: #1a1466; }
 .sr2 { stop-color: #6a1b9a; }
