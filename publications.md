@@ -9,17 +9,6 @@
 
 ---
 
-### Scalable Adaptation of 3D Geometric Foundation Models via Weak Supervision from Internet Video
-![SAGE](assets/images/publications/sage.png)
-
-- Authors: Z. Gao, K. Liu, D. Y. Chen, D. Shi, G. Lin, **J.-W. Bian**†, H. Chen, C. Shen
-- Venue: NeurIPS 2026
-- Topic: Geometry from Video
-- Links: [arXiv](https://arxiv.org/abs/2602.07891) | [Code](https://github.com/aim-uofa/SAGE) | [Scholar](https://scholar.google.com/scholar?q=Scalable+Adaptation+of+3D+Geometric+Foundation+Models+via+Weak+Supervision+from+Internet+Video)
-- TLDR: Adapts 3D geometric foundation models with raw Internet videos instead of 3D labels, cutting Chamfer distance by 20-42% on unseen benchmarks.
-
----
-
 ### DynThinker: Unifying Static 3D and Dynamic 4D Spatial Reasoning
 ![DynThinker](assets/images/publications/dynthinker.png)
 
