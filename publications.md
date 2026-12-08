@@ -23,7 +23,7 @@
 ### SoL-Refiner: Speed-of-Light One-Step Refinement for High-Resolution Video
 ![SoL-Refiner](assets/images/publications/sol_refiner.jpg)
 
-- Authors: H. Liu, T. Ye, S. Xue, S. Gao, Y. Li, J. Chen, H. Li, J. Yu, D. Wang, R. Zhang, L. Zhu, **J.-W. Bian**, S. Han, E. Xie
+- Authors: H. Liu, T. Ye, S. Xue, S. Gao, Y. Li, J. Chen, H. Li, J. Yu, D. Wang, R. Zhang, L. Zhu, **J.-W. Bian**†, S. Han, E. Xie
 - Venue: arXiv 2026
 - Topic: World Generation
 - Links: [Project](https://nvlabs.github.io/Sana/Sol-Refiner/) | [arXiv](https://arxiv.org/abs/2609.37969) | [Code](https://github.com/NVlabs/Sana/tree/sol-engine/models/sol-refiner) | [Open-H3-Regenerate-2K](https://nvlabs.github.io/Sana/Open-H3-Regenerate-2K/) | [Scholar](https://scholar.google.com/scholar?q=SoL-Refiner+Speed-of-Light+One-Step+Refinement+for+High-Resolution+Video)
@@ -34,7 +34,7 @@
 ### SoL-Pi: Recursively Scaling Auto-Research Loops for Efficient Agent Harness
 ![SoL-Pi](assets/images/publications/sol_pi.png)
 
-- Authors: H. Liu, T. Ye, S. Gao, Q. Cao, Y. Li, M. Zhuge, D. Wang, R. Zhang, P. Luo, **J.-W. Bian**, L. Zhu, L. Zhu, E. Xie, S. Han
+- Authors: H. Liu, T. Ye, S. Gao, Q. Cao, Y. Li, M. Zhuge, D. Wang, R. Zhang, P. Luo, **J.-W. Bian**†, L. Zhu, L. Zhu, E. Xie, S. Han
 - Venue: arXiv 2026
 - Topic: Spatial Reasoning & Agents
 - Links: [Project](https://nvlabs.github.io/SoL-Pi/) | [arXiv](https://arxiv.org/abs/2609.20519) | [Code](https://github.com/NVlabs/SoL-Pi) | [Scholar](https://scholar.google.com/scholar?q=SoL-Pi+Recursively+Scaling+Auto-Research+Loops+for+Efficient+Agent+Harness)
