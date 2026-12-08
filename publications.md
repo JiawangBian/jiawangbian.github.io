@@ -1,3 +1,14 @@
+### UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes
+![UniGaussianGPT](assets/images/publications/unigaussiangpt.png)
+
+- Authors: Y. Xie\*, W. Wang\*, Z. Gao, Q. Cao, J. Guo, D. Y. Chen, **J.-W. Bian**†
+- Venue: arXiv 2026
+- Topic: World Generation
+- Links: [Project](https://aresxie.top/unigaussiangpt/) | [arXiv](https://arxiv.org/abs/2612.07585) | [Code](https://github.com/AresCheah/UniGaussianGPT) | [Models](https://huggingface.co/Ares788/UniGaussianGPT) | [Scholar](https://scholar.google.com/scholar?q=UniGaussianGPT+Unified+Autoregressive+Understanding+and+Generation+of+Composable+3D+Gaussian+Scenes)
+- TLDR: An autoregressive model that writes a 3D Gaussian scene token by token while predicting the semantic class of each region it writes, so generated scenes come out labeled and every object can be selected, moved, copied or removed as a whole. It reaches 0.578 3D semantic mIoU on 3D-FRONT (best baseline 0.385) and a layout FID of 68.36 for unconditional generation.
+
+---
+
 ### Scalable Adaptation of 3D Geometric Foundation Models via Weak Supervision from Internet Video
 ![SAGE](assets/images/publications/sage.png)
 
