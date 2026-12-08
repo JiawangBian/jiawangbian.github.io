@@ -108,17 +108,6 @@
 
 ---
 
-### NoPe-NeRF: Optimising Neural Radiance Field with No Pose Prior
-![NoPe-NeRF](assets/images/publications/nope_nerf.png)
-
-- Authors: W. Bian, Z. Wang, K. Li, **J.-W. Bian**, V. A. Prisacariu
-- Venue: CVPR 2023 (Highlight)
-- Topic: Neural 3D Reconstruction
-- Links: [Project](https://nopenet.active.vision/) | [arXiv](https://arxiv.org/abs/2212.07388) | [Code](https://github.com/ActiveVisionLab/NoPe-NeRF) | [Scholar](https://scholar.google.com/scholar?q=NoPe-NeRF%3A+Optimising+Neural+Radiance+Field+with+No+Pose+Prior)
-- TLDR: Optimises NeRF and camera parameters jointly with a pose-free likelihood, removing the need for SfM pose initialisation on unordered photo collections.
-
----
-
 ### SC-DepthV3: Robust Self-supervised Monocular Depth Estimation for Dynamic Scenes
 ![SC-DepthV3](assets/images/publications/sc_depthv3.png)
 
