@@ -5,7 +5,7 @@
 - Venue: arXiv 2026
 - Topic: World Generation
 - Links: [Project](https://aresxie.top/unigaussiangpt/) | [arXiv](https://arxiv.org/abs/2612.07585) | [Code](https://github.com/AresCheah/UniGaussianGPT) | [Models](https://huggingface.co/Ares788/UniGaussianGPT) | [Scholar](https://scholar.google.com/scholar?q=UniGaussianGPT+Unified+Autoregressive+Understanding+and+Generation+of+Composable+3D+Gaussian+Scenes)
-- TLDR: An autoregressive model that writes a 3D Gaussian scene token by token while predicting the semantic class of each region it writes, so generated scenes come out labeled and every object can be selected, moved, copied or removed as a whole. It reaches 0.578 3D semantic mIoU on 3D-FRONT (best baseline 0.385) and a layout FID of 68.36 for unconditional generation.
+- TLDR: Generates 3D Gaussian scenes token by token while predicting each region's semantic class, so scenes come out labeled and every object can be moved or removed whole.
 
 ---
 
@@ -16,7 +16,7 @@
 - Venue: NeurIPS 2026
 - Topic: Geometry from Video
 - Links: [arXiv](https://arxiv.org/abs/2602.07891) | [Code](https://github.com/aim-uofa/SAGE) | [Scholar](https://scholar.google.com/scholar?q=Scalable+Adaptation+of+3D+Geometric+Foundation+Models+via+Weak+Supervision+from+Internet+Video)
-- TLDR: Scales 3D geometric foundation models with raw Internet videos instead of 3D labels, mining training trajectories with sparse SfM anchors and dense rendering consistency; cuts Chamfer distance by 20-42% on unseen benchmarks for MV-DUSt3R and consistently improves VGGT.
+- TLDR: Adapts 3D geometric foundation models with raw Internet videos instead of 3D labels, cutting Chamfer distance by 20-42% on unseen benchmarks.
 
 ---
 
@@ -27,7 +27,7 @@
 - Venue: arXiv 2026
 - Topic: Spatial Reasoning & Agents
 - Links: [arXiv](https://arxiv.org/abs/2610.20598) | [Scholar](https://scholar.google.com/scholar?q=DynThinker+Unifying+Static+3D+and+Dynamic+4D+Spatial+Reasoning)
-- TLDR: A unified VLM that strengthens static 3D and dynamic 4D spatial reasoning together, using decoupled EMA to curb interference between the two and fusing priors from a dynamic geometry encoder; it achieves the best average across nine 3D and 4D benchmarks.
+- TLDR: A unified VLM for static 3D and dynamic 4D spatial reasoning, with decoupled EMA and dynamic geometry priors; best average across nine benchmarks.
 
 ---
 
@@ -38,7 +38,7 @@
 - Venue: arXiv 2026
 - Topic: World Generation
 - Links: [Project](https://nvlabs.github.io/Sana/Sol-Refiner/) | [arXiv](https://arxiv.org/abs/2609.37969) | [Code](https://github.com/NVlabs/Sana/tree/sol-engine/models/sol-refiner) | [Open-H3-Regenerate-2K](https://nvlabs.github.io/Sana/Open-H3-Regenerate-2K/) | [Scholar](https://scholar.google.com/scholar?q=SoL-Refiner+Speed-of-Light+One-Step+Refinement+for+High-Resolution+Video)
-- TLDR: A one-step video refiner that turns low-resolution generations into 4K video and runs 8.91x faster than multi-step refinement. It integrates our Open-H3-Regenerate-2K, the MiniMax H3 refiner that produces 2K video in three steps and is preferred over the official H3 2K API in 87% of user-study judgments.
+- TLDR: A one-step refiner that upscales generated video to 4K, 8.91x faster than multi-step refinement; integrates our Open-H3-Regenerate-2K refiner for MiniMax H3.
 
 ---
 
@@ -49,7 +49,7 @@
 - Venue: arXiv 2026
 - Topic: Spatial Reasoning & Agents
 - Links: [Project](https://nvlabs.github.io/SoL-Pi/) | [arXiv](https://arxiv.org/abs/2609.20519) | [Code](https://github.com/NVlabs/SoL-Pi) | [Scholar](https://scholar.google.com/scholar?q=SoL-Pi+Recursively+Scaling+Auto-Research+Loops+for+Efficient+Agent+Harness)
-- TLDR: An automated pipeline that recursively discovers and validates mechanisms for improving coding-agent harnesses, surfacing four mechanisms that cut inference cost while preserving task performance.
+- TLDR: An automated pipeline that recursively discovers and validates coding-agent harness improvements, cutting inference cost while preserving task performance.
 
 ---
 
@@ -60,7 +60,7 @@
 - Venue: arXiv 2026
 - Topic: World Generation
 - Links: [Project](https://sensengao.github.io/PixWorld/) | [arXiv](https://arxiv.org/abs/2607.05373) | [Code](https://github.com/SensenGao/PixWorld) | [Scholar](https://scholar.google.com/scholar?q=PixWorld+Unifying+3D+Scene+Generation+and+Reconstruction+in+Pixel+Space)
-- TLDR: Unifies 3D scene generation and reconstruction under a single pixel-space diffusion paradigm, supervising diffusion directly on rendered images and using a geometry perception loss from a pretrained 3D foundation model.
+- TLDR: Unifies 3D scene generation and reconstruction in a single pixel-space diffusion model, supervised on rendered images with a geometry perception loss.
 
 ---
 
@@ -82,7 +82,7 @@
 - Venue: ECCV 2026
 - Topic: Neural 3D Reconstruction
 - Links: [Project](https://lhmd.top/volsplat) | [arXiv](https://arxiv.org/abs/2509.19297) | [Code](https://github.com/ziplab/VolSplat) | [Scholar](https://scholar.google.com/scholar?q=VolSplat+Rethinking+Feed-Forward+3D+Gaussian+Splatting+with+Voxel-Aligned+Prediction)
-- TLDR: Replaces pixel-aligned Gaussians with voxel-aligned prediction from a 3D voxel grid, avoiding error-prone 2D feature matching and enabling adaptive Gaussian density for more consistent feed-forward 3DGS.
+- TLDR: Replaces pixel-aligned Gaussians with voxel-aligned prediction, avoiding error-prone 2D matching and giving more consistent feed-forward 3DGS.
 
 ---
 
