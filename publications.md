@@ -13,7 +13,7 @@
 ![DynThinker](assets/images/publications/dynthinker.png)
 
 - Authors: Q. Cao, H. Li, Z. Guo, S. Gao, Z. Gao, H. Zhang, F. He, J. Han, H. Xu, X. Liang, **J.-W. Bian**†
-- Venue: arXiv 2026
+- Venue: ICLR 2027
 - Topic: Spatial Reasoning & Agents
 - Links: [arXiv](https://arxiv.org/abs/2610.20598) | [Scholar](https://scholar.google.com/scholar?q=DynThinker+Unifying+Static+3D+and+Dynamic+4D+Spatial+Reasoning)
 - TLDR: A unified VLM for static 3D and dynamic 4D spatial reasoning, with decoupled EMA and dynamic geometry priors; best average across nine benchmarks.
@@ -35,7 +35,7 @@
 ![SoL-Pi](assets/images/publications/sol_pi.png)
 
 - Authors: H. Liu, T. Ye, S. Gao, Q. Cao, Y. Li, M. Zhuge, D. Wang, R. Zhang, P. Luo, **J.-W. Bian**†, L. Zhu, L. Zhu, E. Xie, S. Han
-- Venue: arXiv 2026
+- Venue: ICLR 2027
 - Topic: Spatial Reasoning & Agents
 - Links: [Project](https://nvlabs.github.io/SoL-Pi/) | [arXiv](https://arxiv.org/abs/2609.20519) | [Code](https://github.com/NVlabs/SoL-Pi) | [Scholar](https://scholar.google.com/scholar?q=SoL-Pi+Recursively+Scaling+Auto-Research+Loops+for+Efficient+Agent+Harness)
 - TLDR: An automated pipeline that recursively discovers and validates coding-agent harness improvements, cutting inference cost while preserving task performance.
